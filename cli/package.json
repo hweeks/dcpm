@@ -44,7 +44,7 @@
     "mustache": "4.0.0",
     "node-fetch": "2.6.0",
     "semver": "7.1.1",
-    "unzipper": "0.10.11",
+    "unzipper": "0.12.4",
     "yargs": "14.2.0"
   },
   "devDependencies": {
